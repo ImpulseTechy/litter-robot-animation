@@ -1,0 +1,26 @@
+# ROS 2 build output
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+# Python
+__pycache__/
+*.pyc
+.venv/
+# Recordings, datasets and trained models: too large for Git
+*.mcap
+*.db3
+*.mp4
+*.mkv
+*.pt
+*.onnx
+datasets/
+runs/
+# KiCad and CAD backups
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.bak
+# Secrets and system files
+.env
+.DS_Store
+.vscode/
